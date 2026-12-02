@@ -1,0 +1,13 @@
+# 构建产物
+/target/
+
+# 环境与密钥（真实值只进 CI 与生产环境注入）
+.env
+.env.local
+.env.*.local
+
+# 系统与编辑器文件
+.DS_Store
+*.swp
+*.swo
+*~

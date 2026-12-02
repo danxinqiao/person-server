@@ -1,0 +1,8 @@
+openapi: 3.1.0
+info:
+  title: person-server API
+  version: "0.0.0"
+  description: |
+    当前生效契约。必须与 person_web/requirements/<编号>/需求总览.md
+    的冻结稿逐字一致（plan_team.md §10）。
+paths: {}
