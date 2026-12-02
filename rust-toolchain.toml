@@ -1,2 +1,4 @@
 [toolchain]
-channel = "stable"
+# ★ 锁定具体版本，保证 CI 与本地一致（plan_server.md §2.1）
+# MSRV 硬门槛 ≥1.88；jsonwebtoken 12 要求 edition 2024
+channel = "1.100.1"
